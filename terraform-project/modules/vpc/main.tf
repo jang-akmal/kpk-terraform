@@ -1,0 +1,1 @@
+/* VPC module main.tf content (from earlier answer) */
